@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>    
+        <style>
+            div,h1{text-align: center; margin-top: 2cm}
+        </style>
+    </head>
+
+    <body>
+        <h1>Ceasar Cipher</h1>
+        <div >
+            <form method="post">
+                {% csrf_token %}
+                <label>Text:</label>
+                <input type="text" name="text" required><br>
+                <br>
+                <label>Shift:</label>
+                <input type="number" name="key" required><br>
+                <br>
+                <button type="submit" name="action" value="encrypt">Encrypt</button>
+                <button type="submit" name="action" value="decrypt">Decrypt</button>
+            </form>
+
+
+                {% if encrypted %}
+                    <h3 >Result: {{ encrypted }}</h3>
+                {% endif %}            
+                
+                
+
+                    <a href=" ">back to home</a>
+        </div>
+    </body>
+
+</html>
+            
